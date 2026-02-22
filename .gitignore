@@ -1,0 +1,43 @@
+# Stack
+.stack-work/
+*.cabal
+stack.yaml.lock
+
+# Cabal
+cabal.dev
+cabal.project.local
+cabal.project.local~
+cabal.project.freeze
+dist/
+dist-newstyle/
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+.hpc
+.hsenv
+.cabal-sandbox/
+cabal.sandbox.config
+*.prof
+*.aux
+*.hp
+*.eventlog
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.tix
